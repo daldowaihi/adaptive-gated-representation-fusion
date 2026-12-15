@@ -1,0 +1,6 @@
+model,stock_years,min,median,max,one_epoch
+Stat-only,71,1,4.0,20,16
+GRU-only,71,1,9.0,56,9
+Concat,71,1,4.0,21,9
+Learned constant,71,1,5.0,26,7
+Gate,71,1,4.0,20,5
